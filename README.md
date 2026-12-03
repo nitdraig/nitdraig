@@ -74,6 +74,8 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nitdraig&theme=react&hide_border=false" height="150" />
 </div>
 
+[![@nitdraig's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=nitdraig&theme=0)](https://git-wrapped.com/2026/nitdraig)
+
 ---
 
 ## 📢 Let's Connect
