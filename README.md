@@ -3,7 +3,7 @@
 <div align="center">
   <img src="https://excelso.xyz/excelso-logo-1.png" width="160" alt="Excelso Logo"/>
   <p><b>Project Manager & Fullstack Web Developer from Argentina ⭐⭐⭐</b></p>
-  <p>AI-Driven PM · FullStack · MBA</p>
+  <p>AI-Driven PM · FullStack · MBA · AI Agent Workflows</p>
   
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/avellaneda-agustin/)
   [![Portfolio](https://img.shields.io/badge/Portfolio-gray?style=flat-square&logo=google-chrome&logoColor=white)](https://agustin.top)
@@ -27,6 +27,7 @@
 
 | Project | Role | Description |
 | :--- | :--- | :--- |
+| 🧠 **[Lexis-Two](https://lexis-two.excelso.xyz)** | Dev / Founder | Open-source human-in-the-loop framework for coding agents: discover → plan → build → review, with human approval at key decisions. Portable across Claude Code, Cursor, Codex and Gemini CLI. |
 | 🚀 **[Flowfolio](https://flowfolio.space)** | Dev / Founder | One complete platform to manage projects, clients, tasks and deliveries. |
 | 🦘 **[Skipy](https://skipy.click)** | PM / Dev / Founder | Multi-tool dashboard designed to speed up daily developer workflows. |
 | 🥗 **[Fuddy](https://fuddy.click)** | PM / Dev / Co-Founder | AI-powered WebApp providing healthy recipe recommendations and nutritional guidance. |
