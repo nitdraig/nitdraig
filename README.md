@@ -92,3 +92,11 @@
 <div  align="center">
    <img  height="180px" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExb2t0dnc0dnY4aG9zb3BrbGRyZHYxdGthcnd2bXJ1Nnh1cTdyc2FqMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/R6gvnAxj2ISzJdbA63/giphy-downsized.gif" alt="GIF"/>
 </div>
+
+
+---
+
+## Thank you for your time, have a nice day🥳
+<div  align="center">
+   <img  height="180px" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExb2t0dnc0dnY4aG9zb3BrbGRyZHYxdGthcnd2bXJ1Nnh1cTdyc2FqMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/R6gvnAxj2ISzJdbA63/giphy-downsized.gif" alt="GIF"/>
+</div>
