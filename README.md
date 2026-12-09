@@ -75,7 +75,7 @@
 * 🤖 **[Roger](https://roger.agustin.top)**: Personal AI financial consultant for smart money management.
 * ⛑️ **[DC Consultora](https://dcconsultora.com.ar)**: A personalized website with an exclusive design, focused on the consultancy, its needs and on par with the client's criteria.
 * 🐾 **[Huellitas Cartagena](https://www.huellitasctgna.com)**: Website for animal rescue NGO. I led product and project management.
-* 📝 **[My Blog](https://en.blog.agustin.top)**: A personal IT space to share knowledge on remote teamwork and agile values.
+* 📝 **[My Blog](https://blog.agustin.top)**: A personal IT space to share knowledge on remote teamwork and agile values.
 
 ---
 
