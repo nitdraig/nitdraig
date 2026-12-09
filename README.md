@@ -46,6 +46,8 @@
 | 🛰️ **IcarisTech** | Web Development Project Manager | 2024 – 2025 |
 | 🔄 **DigiChanges** | Project Manager | 2024 |
 | 🧩 **InkuA** | Product Owner & IT Project Manager | 2024 |
+| 🥗 **Fuddy** | Fullstack Dev & IT Project Manager | 2023 - 2024 |
+| ⛰️ **Advance Valley** | Front-end developer | 2023 |
 
 ---
 
